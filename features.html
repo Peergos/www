@@ -199,6 +199,10 @@ attestation. Single use backup codes cover the day the key is in another coat.</
 which hold up against a quantum computer. Sharing uses a hybrid of X25519 and
 MLKEM-1024, so a file you share today is not readable by someone who records it
 now and waits for better hardware.</p>
+<p>Signatures are post-quantum too, so a quantum computer can't be used to pose as
+you or forge changes to your data. Writes are signed with a hybrid of Ed25519
+and ML-DSA, and your identity uses SLH-DSA, which relies only on the security of
+a hash function.</p>
 <h3 data-hidden-from-toc="true" id="independently-audited">Independently audited</h3>
 <p>We have been audited by <a href="/posts/security-audit-2024">Radically Open Security</a>
 and <a href="/posts/security-audit">Cure53</a>. Both reports are published in full,
