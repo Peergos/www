@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>2026 - Building a better web | Peergos</title>
+    <meta name="description" content="Thirty two releases in a year: mount Peergos as a native drive, calendar and contact sync, a new UI, much faster sync and uploads, and post-quantum signatures and identities.">
+    <link rel="canonical" href="https://peergos.org/posts/2026">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Peergos">
+    <meta property="og:title" content="2026 - Building a better web">
+    <meta property="og:description" content="Thirty two releases in a year: mount Peergos as a native drive, calendar and contact sync, a new UI, much faster sync and uploads, and post-quantum signatures and identities.">
+    <meta property="og:url" content="https://peergos.org/posts/2026">
+    <meta property="og:image" content="https://peergos.org/theme/img/social-card.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Peergos: control your data, control your destiny">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@peergos">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com; font-src 'self' data:;">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="shortcut icon" href="/theme/img/favicon.ico"/>
+    <link rel="stylesheet" href="/theme/css/style.css">
+    <link rel="stylesheet" href="/theme/css/montserrat.css" type="text/css">
+    <link rel="stylesheet" href="/theme/vendor/materialize/css/materialize.min.css" type="text/css"/>
+    <link rel="stylesheet" href="/theme/css/peergos.css" type="text/css"/>
+
+    <link rel="alternate" href="https://peergos.org/feeds/posts.atom.xml" type="application/atom+xml">
+ </head>
+<body class="blog">
+<nav>
+    <div class="nav-wrapper">
+
+
+        <a href="/" class="brand-logo" aria-label="Peergos home"><img src="/theme/img/peergos/logo-main.svg" width="200" height="57" alt="Peergos"/></a>
+        <a href="#" data-activates="mobile" class="button-collapse" aria-label="Menu"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg></a>
+            <ul class="right hide-on-med-and-down">
+                    <li >
+                        <a href="../download"
+>
+                            Download
+                        </a>
+                    </li>
+                    <li >
+                        <a href="../features"
+>
+                            Features
+                        </a>
+                    </li>
+                    <li >
+                        <a href="../pricing"
+>
+                            Pricing
+                        </a>
+                    </li>
+                    <li class="active">
+                        <a href="../blog"
+>
+                            Blog
+                        </a>
+                    </li>
+                    <li >
+                        <a href="../about"
+>
+                            About
+                        </a>
+                    </li>
+                        <li>
+                            <a href="https://book.peergos.org" target="_new">
+                                                        <span>
+                                                               Tech 
+                                                        </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://peergos.net" target="_new" class="btn btn-blue">
+                                                        <span>
+                                                               LOG IN 
+                                                        </span>
+                            </a>
+                        </li>
+		        <li>
+                            <a href="https://peergos.net/?signup=true" target="_new" class="btn">
+                                                        <span>
+                                                               SIGN UP 
+                                                        </span>
+                            </a>
+                        </li>
+			
+
+            </ul>
+
+
+        <ul class="side-nav" id="mobile">
+            <li class="side-nav-header">
+                <a href="/" class="brand-logo" aria-label="Peergos home"><img src="/theme/img/peergos/logo-tower-only-green.svg" width="180" height="180" alt="Peergos"/></a>
+            </li>
+                <li >
+                    <a href="../download"
+>
+                        Download
+                    </a>
+                </li>
+                <li >
+                    <a href="../features"
+>
+                        Features
+                    </a>
+                </li>
+                <li >
+                    <a href="../pricing"
+>
+                        Pricing
+                    </a>
+                </li>
+                <li class="active">
+                    <a href="../blog"
+>
+                        Blog
+                    </a>
+                </li>
+                <li >
+                    <a href="../about"
+>
+                        About
+                    </a>
+                </li>
+                    <li class="hidden-md hidden-lg nav_bar_grey_li">
+                        <a href="https://book.peergos.org" target="_new" class="nav_bar_grey_lnk">
+                            <span class="nav_bar_grey_span">
+                                Tech
+                            </span>
+                        </a>
+                    </li>
+                    <li class="hidden-md hidden-lg nav_bar_grey_li">
+                        <a href="https://peergos.net" target="_new" class="nav_bar_grey_lnk btn btn-blue">
+                            <span class="nav_bar_grey_span">
+                                LOG IN
+                            </span>
+                        </a>
+                    </li>
+                    <li class="hidden-md hidden-lg nav_bar_grey_li">
+                        <a href="https://peergos.net/?signup=true" target="_new" class="nav_bar_grey_lnk btn">
+                            <span class="nav_bar_grey_span">
+                                SIGN UP
+                            </span>
+                        </a>
+                    </li>
+        </ul>
+
+    </div>
+</nav>
+<main>
+    <div class="container bs-docs-container">
+    <div class="row">
+    <div class="col m3 col s4 toc-column">
+    </div>
+    <div class="col m9 col s8 content-column">
+    <h1 class="page-header main-title">2026 - Building a better web</h1>
+    <h3 class="main-title">Published: Fri 25 December 2026</h3>
+    <div class="bs-docs-section">
+    <p>2025 was our biggest year yet, and 2026 was even bigger! We've been so busy building we haven't had time to write a blog post with all the cool stuff we've built for you. We shipped 32 releases, up from 20 last year, and we're still a tiny <a href="/about#team_">team</a>. And we tripled our customers, for the second year in a row!</p>
+<p>We still have no investors and take no Venture Capital. Peergos is a non-profit paid for by the people who use it, through subscriptions and donations, so when we decide what to build next there is nobody else to please. If you're one of those people, thank you. If you'd like to be, you can <a href="https://peergos.net/?signup=true">create an account</a>.</p>
+<p><img class="full-width" src="/theme/img/blog/2026-drive.webp" alt="The new Peergos drive in dark mode, showing a folder of space photos"/></p>
+<p>In 2022 we wrote about what <a href="/posts/a-better-web">a better web</a> would look like. On today's web every site owns your login and your data, and you get to visit them on their terms. We wanted to turn that around so that you own your identity and your data, and apps have to ask you for access. Most of the pieces existed by the end of last year, but you had to come to Peergos to use them. A lot of this year went into making your Peergos data available in the programs you already use.</p>
+<p><center>
+<img class="full-width" src="/theme/img/blog/2026-your-data.svg" alt="Your identity and data in the middle, with your file manager, synced folders, calendar app and contacts app on one side, and sandboxed apps, friends and secret links on the other"/>
+<br/>
+Your file manager, calendar app, Peergos apps, friends and secret links all use the same data, and each one only sees what you've given it access to.
+</center></p>
+<p><b>Major features</b><br/>
+The big ones this year were:</p>
+<ol>
+<li>Mounting Peergos as a native drive on Windows, Linux and Android</li>
+<li>Native calendar and contact sync</li>
+<li>A much faster sync engine</li>
+<li>A new drive UI and a new calendar</li>
+<li>Much faster uploads, downloads and deletes</li>
+<li>Secret links to many files, storage limits and private groups</li>
+<li>Apps that can show tiles in your newsfeed</li>
+<li>Post-quantum signatures and identities</li>
+</ol>
+<p><b>Native drive mount</b><br/>
+You can now mount Peergos as a normal drive from the Windows, Linux and Android apps. Open a spreadsheet in LibreOffice, hit save, and it is encrypted on your machine and stored in Peergos. LibreOffice doesn't need to know we exist. Files are fetched as you open them, so a huge drive doesn't need a huge disk. On Windows you can keep editing when you're offline and the changes are synced when you reconnect. The macOS mount isn't finished yet.</p>
+<p><img class="full-width" src="/theme/img/tour/mount.webp" alt="The mount page, with the drive mounted and calendars, tasks and contacts syncing"/></p>
+<p><b>Calendar and contact sync</b><br/>
+The mount also speaks <a href="https://en.wikipedia.org/wiki/CalDAV">CalDAV</a> and <a href="https://en.wikipedia.org/wiki/CardDAV">CardDAV</a>, the standard protocols for calendars and contacts, so you can use Peergos with the calendar or contacts app you already have. This part does work on macOS. On Android we sync with the native calendar and contacts directly. Calendars and address books say a lot about a person, and until now keeping them in sync across devices mostly meant handing them to Google or Apple.</p>
+<p>We rewrote our own calendar too. It has multi-day events, search, tasks and notifications. You can share a calendar or a single event with a friend and they see your changes live, or send a secret link to someone who isn't on Peergos. There is also a new built-in address book.</p>
+<p><img class="full-width" src="/theme/img/tour/calendar.webp" alt="The new calendar in month view, with an event open"/></p>
+<p><img class="full-width" src="/theme/img/blog/2026-address-book.webp" alt="The address book, showing a contact"/></p>
+<p><b>Sync</b><br/>
+Sync was last year's biggest new feature, and this year we made it a lot faster:</p>
+<ol>
+<li>Syncing lots of small files is about 100x faster</li>
+<li>Checking a folder of 20,000 unchanged files is 50x faster, because the work now depends on how many files changed, not how many there are</li>
+<li>Changes are picked up almost instantly by watching the directory</li>
+</ol>
+<p>It has a new UI, you can pause and resume it (from the system tray as well), and each folder has its own status and log. We also got rid of a lot of spurious conflict files, and fixed problems with files over 2 GiB.</p>
+<p><img class="full-width" src="/theme/img/tour/sync.webp" alt="The new sync page, with a folder up to date"/></p>
+<p><b>New UI</b><br/>
+The drive has been redesigned, and so have the newsfeed, social page and launcher. You can now browse inside a zip file without downloading all of it, view the files in it, and even add files to it. PDFs can be edited in place. Uploads no longer block anything, so you can carry on browsing while a big folder goes up, with a time estimate and a cancel button.</p>
+<p>We've added German, Korean, Dutch and Greek, and a language picker to find them. Under the hood we moved from Vue 2 to Vue 3, and every script and stylesheet is now covered by <a href="https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity">Subresource Integrity</a>, which makes it easier for anyone to check that a server is giving you the code we published.</p>
+<p>Much of this is the work of <a href="https://github.com/arisoik">@arisoik</a>, who contributed the drive UI, the calendar, the sync and mount pages, the apps gallery and a long list of fixes. Thank you!</p>
+<p><b>Desktop and Android apps</b><br/>
+The desktop apps now have a tray icon which shows the sync status, can start on boot, and support hardware security keys. On Linux we recommend installing from our <a href="https://flatpak.peergos.org">Flatpak</a>.</p>
+<p><center>
+<img src="/theme/img/blog/2026-phone.webp" width="320" alt="The drive on a phone sized screen"/>
+<br/>
+The drive on a phone sized screen
+</center></p>
+<p>On Android, logging in used to spend several seconds in scrypt, and that is down to 200 ms now that we use native crypto libraries. Big uploads and downloads are 5x faster, downloads continue in the background, and the OS no longer kills sync halfway through.</p>
+<p><b>Faster uploads, downloads and writes</b><br/>
+Writing to Peergos used to take 4 round trips to the server for each write. Now it takes 1, with up to 1000x fewer signatures. If you live a long way from your server this is the change you'll notice most.</p>
+<p><center>
+<img class="full-width" src="/theme/img/blog/2026-round-trips.svg" alt="A write took four round trips to the server in 2025 and takes one in 2026"/>
+</center></p>
+<p>Along with that:</p>
+<ol>
+<li>Uploading a big directory of small files is 20x faster</li>
+<li>Resuming an interrupted upload is 1000x faster for large directories</li>
+<li>Deleting a large folder is 10x faster</li>
+<li>Granting write access is 40x faster</li>
+<li>The social feed loads 30x faster if you have a lot of friends</li>
+</ol>
+<p>And in our final release of the year, v1.50, uploads and downloads are 2-4.5x faster on a fast connection. Downloads keep more of a file in flight at once, and a browser can now use twice as many connections to S3 storage, for both uploads and downloads.</p>
+<p>You can also mark files and folders to be available offline.</p>
+<p><b>Multi-file secret links and groups</b><br/>
+A secret link can now hold up to 100 files and folders from anywhere in your drive, and each one can be read-only or writable. If you let someone write to a folder, you can limit how much space they can use.</p>
+<p><center>
+<img src="/theme/img/blog/2026-secret-link.webp" width="480" alt="Creating one secret link to a read-only folder, a writable file and a writable folder"/>
+<br/>
+One link to a read-only folder, a writable file and a writable folder
+</center></p>
+<p>You can also make your own groups to share with. The members can't see each other, or what you've called the group. Blocking someone is now separate from unfollowing them, and stronger.</p>
+<p><b>Apps</b><br/>
+Apps in Peergos run in a <a href="/posts/a-better-web">sandbox</a> which stops them sending your data anywhere, including to the person who wrote the app. This year they got a lot more useful. You can give an app lasting access to a folder, so a music player can read your music and nothing else. You can install an app straight from a zip file. There's an experimental office suite, which is LibreOffice compiled to run in the browser.</p>
+<p><img class="full-width" src="/theme/img/blog/2026-launcher.webp" alt="The launcher with apps including chess, drawio, an ebook reader, notes and tldraw"/></p>
+<p><center>
+<img src="/theme/img/blog/2026-weboffice.webp" width="640" alt="The experimental office suite, with a document, a spreadsheet, a presentation and a drawing"/>
+<br/>
+The experimental office suite
+</center></p>
+<p>Apps can also draw tiles in your newsfeed. The first one shows calendar events, so if a friend shares an event you see when and where it is right there in the feed. The tile runs in the same sandbox and only gets to read the one file it is showing. There is no algorithm choosing what goes in the feed and there are no ads in it. It's just what your friends have shared with you.</p>
+<p><center>
+<img src="/theme/img/blog/2026-feed.webp" width="520" alt="A newsfeed with two photos and a calendar event shared by a friend"/>
+<br/>
+Photos and a calendar event from a friend
+</center></p>
+<p><b>Post-quantum signatures</b><br/>
+Last year we made sharing safe against a future quantum computer. The remaining piece was signatures, which are what prove that a change to your data was made by you. As of v1.47 those are post-quantum too. We use two kinds. Day to day writes are signed with a hybrid of Ed25519 and <a href="https://en.wikipedia.org/wiki/ML-DSA">ML-DSA</a>. Your identity itself uses <a href="https://en.wikipedia.org/wiki/SPHINCS%2B">SLH-DSA</a>, which is slower with bigger signatures, but relies on nothing except the security of a hash function.</p>
+<p><center>
+<img class="full-width" src="/theme/img/blog/2026-post-quantum.svg" alt="File encryption and sharing are already post-quantum. Signatures on data and identities are too since version 1.47"/>
+</center></p>
+<p>New accounts get these from the start. If you already have an account it will be migrated automatically when you log in with an up to date version, so if you self-host, upgrade your server. We added support for reading the new signatures a few releases before turning them on, so that people could upgrade first.</p>
+<p>We're rolling out <a href="/posts/blake3">BLAKE3</a> in the same way, to replace our own tree hash. Reading is supported now and writing will follow.</p>
+<p><b>Portable identity</b><br/>
+Owning your identity doesn't mean much if your server can hold it hostage. You have been able to move your account between servers for a while, but that assumed the old server was there to help. Now, if you have a mirror and your home server disappears or turns malicious, you can move to the mirror without it. Your friends and the links you've shared come with you.</p>
+<p><b>Server-side scalability</b><br/>
+We want it to be cheap and easy to run a Peergos server, whether it's for you or for thousands of people. An idle server now uses 7x less CPU and writes to disk 2000x less. Each user's blocks are now stored separately, so garbage collection on a multi-terabyte server takes minutes instead of hours, and users who haven't changed anything cost nothing. If you self-host, note that you now need Java 25.</p>
+<p>We've also improved NAT traversal, so more servers can be reached from behind a home router, and switched to a <a href="https://en.wikipedia.org/wiki/QUIC">QUIC</a> implementation written purely in Java.</p>
+<p><b>Looking ahead</b><br/>
+Next year we're going to build a decentralised PKI, account recovery, private friending links and pathless secret links. We'll upgrade our directory format to make it much faster and more scalable, write an iOS app, start writing BLAKE3 hashes and finish the macOS mount.</p>
+<p>When we wrote that post in 2022 you had to do all of this inside Peergos. Now there are people who keep their files, photos, calendar and contacts in Peergos, open them in whatever program they like, and don't have to trust us with any of it.</p>
+<p>If you want a web like that, <a href="https://peergos.net/?signup=true">create an account</a>, <a href="https://book.peergos.org/features/self.html">run your own server</a> or <a href="https://donorbox.org/peergos">make a donation</a>.</p>
+<p>Have a merry Christmas and happy new year!</p>
+<hr />
+<div class="post-index more-posts">
+    <h2 class="post-year">More posts</h2>
+    <ul class="post-list">
+        <li>
+            <time datetime="2025-12-27">27 Dec 2025</time>
+            <a href="../posts/2025">2025 - What a year!</a>
+        </li>
+        <li>
+            <time datetime="2025-07-14">14 Jul 2025</time>
+            <a href="../posts/decentralization">Decentralization Matters</a>
+        </li>
+        <li>
+            <time datetime="2024-11-18">18 Nov 2024</time>
+            <a href="../posts/security-audit-2024">Security audit 2024</a>
+        </li>
+        <li>
+            <time datetime="2023-05-09">9 May 2023</time>
+            <a href="../posts/blake3">Reasons to prefer blake3 over sha256</a>
+        </li>
+        <li>
+            <time datetime="2022-08-02">2 Aug 2022</time>
+            <a href="../posts/a-better-web">A better web</a>
+        </li>
+        <li>
+            <time datetime="2022-04-08">8 Apr 2022</time>
+            <a href="../posts/markdown-browser">Markdown browser</a>
+        </li>
+    </ul>
+    <p><a href="../blog">Everything we have written</a></p>
+</div>
+    </div>
+    <span class="pull-right">
+                                        <a class="btn btn-default" role="button"
+                                           href="#">Back to Top</a>
+                                </span>
+
+    </div>
+    </div>
+    </div>
+</main>
+    <div class="index">
+
+
+<footer class="page-footer">
+    <div class="">
+        <div class="row">
+            <div class="col l6 m6 s12 footer-logo">
+                <img src="/theme/img/peergos/logo-dark-bg.svg" width="230" height="60" alt="Peergos">
+            </div>
+
+            <div class="col l3 m4 s12">
+                <h2 class="footer-heading white-text">About Us</h2>
+                <ul>
+                    <li><a href="https://book.peergos.org/" target="_new">Tech book</a></li>
+                    <li><a href="/about" >About</a></li>
+                    <li><a href="/contact" >Contact</a></li>
+                    <li><a href="/faq" >FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="col l3 m3 s12">
+                <h2 class="footer-heading white-text">Community</h2>
+                <ul>
+                    <!--<li><a href="http://blog.peergos.org" target="_new">Blog</a></li>-->
+                    <li><a href="https://github.com/peergos/peergos" target="_new">
+                      <img src="/theme/img/contact/github.svg" width="100" height="100" alt="Peergos on GitHub">
+                    </a></li>
+                    <li><a href="https://matrix.to/#/#peergos-chat:matrix.org" target="_new">
+                      <img src="/theme/img/contact/matrix.png" width="100" height="100" alt="The Peergos Matrix room">
+                    </a></li>
+                    <li><a href="https://mastodon.social/@peergos" rel="me" target="_new">
+                    <img src="/theme/img/contact/mastodon.svg" width="100" height="100" class="icon-pad-16" alt="Peergos on Mastodon">
+                    </a></li>
+                    <li><a href="https://bsky.app/profile/peergos.org" target="_new">
+                    <img src="/theme/img/contact/bluesky.svg" width="100" height="100" class="icon-pad-14" alt="Peergos on Bluesky">
+                    </a></li>
+                    <li><a href="https://twitter.com/peergos" target="_new">
+                    <img src="/theme/img/contact/twitter.svg" width="100" height="100" alt="Peergos on Twitter">
+                    </a></li>
+                    <li><a href="https://reddit.com/r/peergos" target="_new">
+                    <img src="/theme/img/contact/reddit.png" width="100" height="100" alt="Peergos on Reddit">
+                    </a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-copyright">
+            <div class="row">
+                <div class="col s12">
+                    © PEERGOS
+                </div>
+
+            </div>
+        </div>
+
+</footer>
+
+    </div>
+</div>
+<script src="/theme/vendor/jquery/dist/jquery.min.js" defer></script>
+<script src="/theme/vendor/materialize/js/materialize.min.js" defer></script>
+<script src="/theme/js/site.js" defer></script>
+
+</body>
+</html>
